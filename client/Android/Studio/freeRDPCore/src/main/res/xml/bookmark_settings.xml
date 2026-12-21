@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+   单台设备的设置。
+   与「设置」里的全局项分开：这里改的只影响当前设备。
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:freerdp="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory android:title="@string/settings_cat_device">
+
+        <Preference
+            android:key="bookmark.scope"
+            android:selectable="false"
+            android:title="@string/settings_device_scope" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="category.host"
+        android:title="@string/settings_cat_connection">
+
+        <EditTextPreference
+            android:key="bookmark.label"
+            android:singleLine="true"
+            android:title="@string/settings_label"
+            app:useSimpleSummaryProvider="true" />
+        <EditTextPreference
+            android:key="bookmark.hostname"
+            android:singleLine="true"
+            android:title="@string/settings_hostname"
+            app:useSimpleSummaryProvider="true" />
+        <com.freerdp.freerdpcore.utils.IntEditTextPreference
+            android:inputType="number"
+            android:key="bookmark.port"
+            android:numeric="integer"
+            android:title="@string/settings_port"
+            freerdp:bounds_default="3389"
+            freerdp:bounds_max="65535"
+            freerdp:bounds_min="1"
+            app:useSimpleSummaryProvider="true" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/settings_cat_login">
+
+        <Preference
+            android:key="bookmark.credentials"
+            android:title="@string/settings_credentials"
+            app:fragment="com.freerdp.freerdpcore.presentation.BookmarkActivity$CredentialsFragment" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="category.settings"
+        android:title="@string/settings_cat_display_quality">
+
+        <Preference
+            android:key="bookmark.screen"
+            android:summary="@string/settings_screen_summary"
+            android:title="@string/settings_screen"
+            app:fragment="com.freerdp.freerdpcore.presentation.BookmarkActivity$ScreenFragment" />
+
+        <Preference
+            android:key="bookmark.performance"
+            android:summary="@string/settings_performance_summary"
+            android:title="@string/settings_performance"
+            app:fragment="com.freerdp.freerdpcore.presentation.BookmarkActivity$PerformanceFragment" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/settings_cat_device_advanced">
+
+        <Preference
+            android:key="bookmark.advanced"
+            android:summary="@string/settings_advanced_summary"
+            android:title="@string/settings_advanced"
+            app:fragment="com.freerdp.freerdpcore.presentation.BookmarkActivity$AdvancedFragment" />
+
+        <Preference
+            android:key="bookmark.debug"
+            android:title="@string/settings_debug"
+            app:fragment="com.freerdp.freerdpcore.presentation.BookmarkActivity$DebugFragment" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

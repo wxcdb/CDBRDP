@@ -1,0 +1,12 @@
+prefix=C:/dev/root/CDBRDP/client/Android/Studio/freeRDPCore/src/main/jniLibs/x86_64
+exec_prefix=C:/dev/root/CDBRDP/client/Android/Studio/freeRDPCore/src/main/jniLibs/x86_64
+libdir=C:/dev/root/CDBRDP/client/Android/Studio/freeRDPCore/src/main/jniLibs/x86_64/lib
+includedir=C:/dev/root/CDBRDP/client/Android/Studio/freeRDPCore/src/main/jniLibs/x86_64/include/libpng16
+
+Name: libpng
+Description: Loads and saves PNG files
+Version: 1.6.58
+Requires.private: zlib
+Libs: -L${libdir} -lpng16
+Libs.private: -lz -lm
+Cflags: -I${includedir}

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  触控板光标：只保留一个小光标，不再有按钮组。
+  手势直接在 TouchPointerView 上处理（轻点左键 / 长按拖动 / 双指轻点右键 / 双指滑动滚动）。
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/tp_cluster"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:clipChildren="false"
+    android:clipToPadding="false">
+
+    <ImageView
+        android:id="@+id/tp_cursor"
+        android:layout_width="@dimen/tp_cursor_size"
+        android:layout_height="@dimen/tp_cursor_size"
+        android:elevation="@dimen/tp_elevation"
+        android:scaleType="fitXY"
+        android:src="@drawable/ic_cursor"
+        app:tint="@color/tp_icon" />
+
+</FrameLayout>

@@ -1,0 +1,8 @@
+# 复制为同目录下的 local.properties，并改成自己的路径（local.properties 不提交到版本库）
+sdk.dir=/path/to/android-sdk
+
+# Release 签名配置（密钥文件请放在仓库外）
+RELEASE_STORE_FILE=/path/to/release.keystore
+RELEASE_KEY_ALIAS=your-key-alias
+RELEASE_STORE_PASSWORD=your-store-password
+RELEASE_KEY_PASSWORD=your-key-password

@@ -1,0 +1,16 @@
+# Opus codec reference implementation pkg-config file
+
+prefix=C:/dev/root/CDBRDP/client/Android/Studio/freeRDPCore/src/main/jniLibs/x86_64
+exec_prefix=C:/dev/root/CDBRDP/client/Android/Studio/freeRDPCore/src/main/jniLibs/x86_64
+libdir=C:/dev/root/CDBRDP/client/Android/Studio/freeRDPCore/src/main/jniLibs/x86_64/lib
+includedir=C:/dev/root/CDBRDP/client/Android/Studio/freeRDPCore/src/main/jniLibs/x86_64/include
+
+Name: Opus
+Description: Opus IETF audio codec ( build)
+URL: https://opus-codec.org/
+Version: 1.5.2
+Requires:
+Conflicts:
+Libs: -LC:/dev/root/CDBRDP/client/Android/Studio/freeRDPCore/src/main/jniLibs/x86_64/lib -lopus
+Libs.private: -lm
+Cflags: -IC:/dev/root/CDBRDP/client/Android/Studio/freeRDPCore/src/main/jniLibs/x86_64/include/opus

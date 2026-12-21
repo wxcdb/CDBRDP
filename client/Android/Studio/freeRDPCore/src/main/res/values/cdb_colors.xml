@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cdb_bg">#F3F5F0</color>
+    <color name="cdb_surface">#FFFFFF</color>
+    <color name="cdb_text">#0E1410</color>
+    <color name="cdb_text_2">#55605A</color>
+    <color name="cdb_text_3">#86918A</color>
+    <color name="cdb_primary">#4E6B0A</color>
+    <color name="cdb_primary_dark">#3A5107</color>
+    <color name="cdb_primary_soft">#ECF5D2</color>
+    <color name="cdb_green">#2F8F4E</color>
+    <color name="cdb_orange">#C97A12</color>
+    <color name="cdb_red">#D64545</color>
+    <color name="cdb_divider">#E5EAE2</color>
+    <color name="cdb_row_line">#E5EAE2</color>
+    <color name="cdb_dark">#0B0F0D</color>
+    <color name="cdb_dark_2">#1A211D</color>
+    <color name="cdb_dock">#F20B0F0D</color>
+    <color name="cdb_thumb_purple_1">#211F34</color>
+    <color name="cdb_thumb_purple_2">#0E0D16</color>
+    <color name="cdb_thumb_teal_1">#153F35</color>
+    <color name="cdb_thumb_teal_2">#081713</color>
+    <color name="cdb_thumb_blue_1">#1A2D38</color>
+    <color name="cdb_thumb_blue_2">#0A1217</color>
+    <color name="cdb_thumb_sunset_1">#4A3320</color>
+    <color name="cdb_thumb_sunset_2">#1A120C</color>
+    <color name="cdb_chevron">#A2ADA5</color>
+    <color name="cdb_fill">#EEF2EC</color>
+    <color name="cdb_fill_2">#E8EEE6</color>
+    <color name="cdb_fill_3">#F1F4EF</color>
+    <color name="cdb_stroke">#DDE4DC</color>
+    <color name="cdb_stroke_dash">#C7D0C8</color>
+    <color name="cdb_handle">#C4CEC6</color>
+    <color name="cdb_green_soft">#EAF6EC</color>
+    <color name="cdb_scrim">#66000000</color>
+    <color name="cdb_on_primary">#FFFFFF</color>
+
+    <!-- 设备预览 / 会话主视觉固定使用深色工业风，浅色主题下也不跟随反色 -->
+    <color name="cdb_hero_bg_1">#1D3B33</color>
+    <color name="cdb_hero_bg_2">#13201C</color>
+    <color name="cdb_hero_bg_3">#080C0B</color>
+    <color name="cdb_hero_text">#F4F7F5</color>
+    <color name="cdb_hero_text_2">#A9B8B1</color>
+    <color name="cdb_hero_pill">#CC0A100E</color>
+    <color name="cdb_hero_stroke">#33FFFFFF</color>
+    <color name="cdb_lime">#C8F53F</color>
+    <color name="cdb_lime_dark">#0C1207</color>
+
+    <!-- 设备页：仿参考页面的深绿/浅薄荷配色 -->
+    <color name="cdb_home_accent">#1F5B45</color>
+    <color name="cdb_home_accent_soft">#E3EFE7</color>
+    <color name="cdb_home_tag">#4C6B5D</color>
+    <color name="cdb_home_card_stroke">#E3E9E3</color>
+    <color name="cdb_home_thumb_placeholder_1">#B5C3CD</color>
+    <color name="cdb_home_thumb_placeholder_2">#92A6B4</color>
+    <color name="cdb_home_badge">#99000000</color>
+</resources>

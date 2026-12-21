@@ -1,0 +1,10 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/cdb_menu_connect" android:title="@string/cdb_enter_desktop" />
+    <item android:id="@+id/cdb_menu_edit" android:title="@string/cdb_edit" />
+    <item android:id="@+id/cdb_menu_credentials" android:title="@string/cdb_menu_credentials" />
+    <item android:id="@+id/cdb_menu_advanced" android:title="@string/cdb_menu_advanced" />
+    <item android:id="@+id/cdb_menu_shortcut" android:title="@string/cdb_menu_shortcut" />
+    <item android:id="@+id/cdb_menu_copy_address" android:title="@string/cdb_menu_copy_address" />
+    <item android:id="@+id/cdb_menu_export" android:title="@string/cdb_export" />
+    <item android:id="@+id/cdb_menu_delete" android:title="@string/cdb_delete" />
+</menu>

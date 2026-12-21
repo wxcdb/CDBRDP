@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 新建设备时套用的初始值；不会改动已经存在的设备。 -->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory android:title="@string/settings_cat_defaults_display">
+
+        <ListPreference
+            android:defaultValue="automatic"
+            android:entries="@array/default_resolution_entries"
+            android:entryValues="@array/default_resolution_values"
+            android:key="@string/preference_key_default_resolution"
+            android:title="@string/settings_default_resolution"
+            app:useSimpleSummaryProvider="true" />
+
+        <ListPreference
+            android:defaultValue="32"
+            android:entries="@array/default_colors_entries"
+            android:entryValues="@array/default_colors_values"
+            android:key="@string/preference_key_default_colors"
+            android:title="@string/settings_default_colors"
+            app:useSimpleSummaryProvider="true" />
+
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="@string/preference_key_default_h264"
+            android:summary="@string/settings_default_h264_summary"
+            android:title="@string/settings_default_h264" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/settings_cat_defaults_note">
+
+        <Preference
+            android:selectable="false"
+            android:summary="@string/settings_defaults_note"
+            android:title="@string/settings_defaults_note_title" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

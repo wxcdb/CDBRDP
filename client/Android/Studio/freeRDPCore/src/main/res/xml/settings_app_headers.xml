@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+   全局设置入口。
+   这里只放“对所有设备生效”的选项；分辨率、画质、声音等单设备选项
+   在「设备详情 → 设置」里，避免两处同名开关互相覆盖。
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory android:title="@string/settings_cat_general">
+
+        <Preference
+            android:icon="@drawable/ic_tune"
+            android:key="settings.appearance"
+            android:summary="@string/settings_cat_appearance_summary"
+            android:title="@string/settings_cat_appearance"
+            app:fragment="com.freerdp.freerdpcore.presentation.ApplicationSettingsActivity$AppearanceFragment" />
+
+        <Preference
+            android:icon="@drawable/cdb_ic_pointer"
+            android:key="settings.input"
+            android:summary="@string/settings_cat_input_summary"
+            android:title="@string/settings_cat_input"
+            app:fragment="com.freerdp.freerdpcore.presentation.ApplicationSettingsActivity$InputFragment" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/settings_cat_defaults">
+
+        <Preference
+            android:icon="@drawable/cdb_ic_monitor"
+            android:key="settings.defaults"
+            android:summary="@string/settings_cat_defaults_summary"
+            android:title="@string/settings_cat_defaults_title"
+            app:fragment="com.freerdp.freerdpcore.presentation.ApplicationSettingsActivity$DefaultsFragment" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/settings_cat_connection">
+
+        <Preference
+            android:icon="@drawable/cdb_ic_speed"
+            android:key="settings.network"
+            android:summary="@string/settings_cat_network_summary"
+            android:title="@string/settings_cat_network"
+            app:fragment="com.freerdp.freerdpcore.presentation.ApplicationSettingsActivity$NetworkFragment" />
+
+        <Preference
+            android:icon="@drawable/ic_battery_saver"
+            android:key="settings.power"
+            android:title="@string/settings_cat_power"
+            app:fragment="com.freerdp.freerdpcore.presentation.ApplicationSettingsActivity$PowerFragment" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/settings_cat_more">
+
+        <Preference
+            android:icon="@drawable/ic_security"
+            android:key="settings.security"
+            android:title="@string/settings_cat_security"
+            app:fragment="com.freerdp.freerdpcore.presentation.ApplicationSettingsActivity$SecurityFragment" />
+
+        <Preference
+            android:icon="@drawable/ic_experiment"
+            android:key="settings.experimental"
+            android:title="@string/settings_cat_experimental"
+            app:fragment="com.freerdp.freerdpcore.presentation.ApplicationSettingsActivity$ExperimentalFragment" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

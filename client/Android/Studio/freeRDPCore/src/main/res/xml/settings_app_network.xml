@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory android:title="@string/settings_cat_transport">
+
+        <SwitchPreferenceCompat
+            android:defaultValue="false"
+            android:key="@string/preference_key_experimental_udp"
+            android:summary="@string/settings_experimental_udp_summary"
+            android:title="@string/settings_experimental_udp" />
+
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="@string/preference_key_power_auto_reconnect"
+            android:title="@string/settings_power_auto_reconnect" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/settings_cat_transport_note">
+
+        <Preference
+            android:selectable="false"
+            android:summary="@string/settings_network_note"
+            android:title="@string/settings_network_note_title" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

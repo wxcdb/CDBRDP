@@ -1,0 +1,14 @@
+prefix=C:/dev/root/CDBRDP/client/Android/Studio/freeRDPCore/src/main/jniLibs/x86_64
+exec_prefix=${prefix}
+libdir=C:/dev/root/CDBRDP/client/Android/Studio/freeRDPCore/src/main/jniLibs/x86_64/lib
+includedir=C:/dev/root/CDBRDP/client/Android/Studio/freeRDPCore/src/main/jniLibs/x86_64/include
+
+Name: libswscale
+Description: FFmpeg image rescaling library
+Version: 9.5.100
+Requires: 
+Requires.private: libavutil >= 60.26.100
+Conflicts:
+Libs: -L${libdir}  -lswscale 
+Libs.private: -lm -latomic
+Cflags: -I${includedir}

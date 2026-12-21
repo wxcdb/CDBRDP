@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+   Session control grip
+
+   The only persistent control on the session screen: a very small translucent
+   bar, bottom-centre in portrait and right-centre in landscape. Sizes and the
+   docking edge are applied in SessionGripHandle.applyOrientationLayout().
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/floating_toolbar_container"
+    android:layout_width="52dp"
+    android:layout_height="26dp"
+    android:layout_centerInParent="true"
+    android:background="?attr/selectableItemBackgroundBorderless"
+    android:contentDescription="@string/cdb_session_actions">
+
+    <View
+        android:id="@+id/floating_toolbar_grip_bar"
+        android:layout_width="34dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center"
+        android:background="@drawable/cdb_bg_grip" />
+</FrameLayout>

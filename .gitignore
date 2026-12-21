@@ -1,0 +1,26 @@
+# Build outputs
+build/
+.gradle/
+.cxx/
+*.apk
+*.aab
+*.aar
+*.o
+*.so.tmp
+
+# Local machine configuration (SDK path, signing keys and passwords)
+local.properties
+signing/
+*.jks
+*.keystore
+*.log
+
+# IDE / editor
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# CMake in-tree builds
+CMakeCache.txt
+CMakeFiles/

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="PreferenceTheme.CDB" parent="PreferenceThemeOverlay">
+        <item name="preferenceStyle">@style/Cdb.Preference</item>
+        <item name="preferenceCategoryStyle">@style/Cdb.PreferenceCategory</item>
+        <item name="checkBoxPreferenceStyle">@style/Cdb.CheckBoxPreference</item>
+        <item name="switchPreferenceCompatStyle">@style/Cdb.SwitchPreference</item>
+        <item name="editTextPreferenceStyle">@style/Cdb.EditTextPreference</item>
+        <item name="dialogPreferenceStyle">@style/Cdb.DialogPreference</item>
+    </style>
+
+    <style name="Cdb.Preference" parent="@style/Preference">
+        <item name="android:layout">@layout/preference_cdb</item>
+    </style>
+
+    <style name="Cdb.PreferenceCategory" parent="@style/Preference.Category">
+        <item name="android:layout">@layout/preference_cdb_category</item>
+    </style>
+
+    <style name="Cdb.CheckBoxPreference" parent="@style/Preference.CheckBoxPreference">
+        <item name="android:layout">@layout/preference_cdb</item>
+    </style>
+
+    <style name="Cdb.SwitchPreference" parent="@style/Preference.SwitchPreferenceCompat">
+        <item name="android:layout">@layout/preference_cdb</item>
+    </style>
+
+    <style name="Cdb.EditTextPreference" parent="@style/Preference.DialogPreference.EditTextPreference">
+        <item name="android:layout">@layout/preference_cdb</item>
+    </style>
+
+    <style name="Cdb.DialogPreference" parent="@style/Preference.DialogPreference">
+        <item name="android:layout">@layout/preference_cdb</item>
+    </style>
+
+</resources>

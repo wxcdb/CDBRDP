@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tp_button_bg">#FF3C4043</color>
+    <color name="tp_icon">#FFE8EAED</color>
+    <color name="tp_on_accent">#FF202124</color>
+    <color name="tp_accent">#FF8AB4F8</color>
+    <color name="tp_shadow">#55000000</color>
+    <color name="tp_leader">#55E8EAED</color>
+    <color name="tp_close">#FFF28B82</color>
+
+    <color name="cdb_bg">#080B0A</color>
+    <color name="cdb_surface">#101512</color>
+    <color name="cdb_text">#F2F5F3</color>
+    <color name="cdb_text_2">#A2AEA7</color>
+    <color name="cdb_text_3">#6E7A73</color>
+    <color name="cdb_primary">#C8F53F</color>
+    <color name="cdb_primary_dark">#A9D62E</color>
+    <color name="cdb_primary_soft">#232E16</color>
+    <color name="cdb_green">#8FE388</color>
+    <color name="cdb_orange">#F2A93B</color>
+    <color name="cdb_red">#FF6363</color>
+    <color name="cdb_divider">#1B241F</color>
+    <color name="cdb_row_line">#1F2923</color>
+    <color name="cdb_dark">#0A0E0C</color>
+    <color name="cdb_dark_2">#1A211D</color>
+    <color name="cdb_dock">#F20B100E</color>
+    <color name="cdb_thumb_purple_1">#211F34</color>
+    <color name="cdb_thumb_purple_2">#0E0D16</color>
+    <color name="cdb_thumb_teal_1">#173F35</color>
+    <color name="cdb_thumb_teal_2">#081713</color>
+    <color name="cdb_thumb_blue_1">#1A2D38</color>
+    <color name="cdb_thumb_blue_2">#0A1217</color>
+    <color name="cdb_thumb_sunset_1">#4A3320</color>
+    <color name="cdb_thumb_sunset_2">#1A120C</color>
+    <color name="cdb_chevron">#4F5B54</color>
+    <color name="cdb_fill">#0B100D</color>
+    <color name="cdb_fill_2">#161E19</color>
+    <color name="cdb_fill_3">#0E1411</color>
+    <color name="cdb_stroke">#202B24</color>
+    <color name="cdb_stroke_dash">#2B3830</color>
+    <color name="cdb_handle">#3C4A42</color>
+    <color name="cdb_green_soft">#162112</color>
+    <color name="cdb_scrim">#99000000</color>
+    <color name="cdb_on_primary">#0B1007</color>
+
+    <color name="cdb_hero_bg_1">#1D3B33</color>
+    <color name="cdb_hero_bg_2">#13201C</color>
+    <color name="cdb_hero_bg_3">#080C0B</color>
+    <color name="cdb_hero_text">#F4F7F5</color>
+    <color name="cdb_hero_text_2">#A9B8B1</color>
+    <color name="cdb_hero_pill">#CC0A100E</color>
+    <color name="cdb_hero_stroke">#33FFFFFF</color>
+    <color name="cdb_lime">#C8F53F</color>
+    <color name="cdb_lime_dark">#0C1207</color>
+
+    <color name="cdb_home_accent">#C8F53F</color>
+    <color name="cdb_home_accent_soft">#232E16</color>
+    <color name="cdb_home_tag">#8FA096</color>
+    <color name="cdb_home_card_stroke">#202B24</color>
+    <color name="cdb_home_thumb_placeholder_1">#52616B</color>
+    <color name="cdb_home_thumb_placeholder_2">#35424B</color>
+    <color name="cdb_home_badge">#B3000000</color>
+</resources>

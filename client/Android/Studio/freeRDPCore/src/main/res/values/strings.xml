@@ -1,0 +1,372 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <!-- Button labels -->
+    <string name="yes">是</string>
+    <string name="no">否</string>
+    <string name="cancel">取消</string>
+    <string name="save">保存</string>
+    <string name="cont">继续</string>
+    <string name="login">登录</string>
+    <!-- Home menu items -->
+    <string name="menu_search">搜索</string>
+    <string name="menu_about">关于</string>
+    <string name="menu_help">帮助</string>
+    <string name="menu_new_bookmark">新建连接</string>
+    <string name="menu_app_settings">设置</string>
+    <!-- Bookmark menu items -->
+    <string name="menu_connect">连接</string>
+    <string name="menu_edit">编辑</string>
+    <string name="menu_delete">删除</string>
+    <string name="bookmark_export">分享</string>
+    <string name="export_failed">分享连接失败</string>
+    <!-- Session menu items -->
+    <string name="menu_sys_keyboard">键盘</string>
+    <string name="menu_ext_keyboard">功能键</string>
+    <string name="menu_touch_pointer">触摸指针</string>
+    <string name="kbd_win_key">Windows 键</string>
+    <string name="tp_hscroll">横向滚动</string>
+    <string name="tp_middle_click">中键单击</string>
+    <!-- List section headers -->
+    <!-- Search strings -->
+    <string name="quick_connect_to">连接到：%s</string>
+    <!-- List placeholder labels -->
+    <!-- Bookmark settings strings -->
+    <string name="settings_cat_host">主机</string>
+    <string name="settings_label">名称</string>
+    <string name="settings_hostname">地址</string>
+    <string name="settings_port">端口</string>
+    <string name="settings_cat_credentials">登录凭据</string>
+    <string name="settings_credentials">登录凭据</string>
+    <string name="settings_username">用户名</string>
+    <string name="settings_password">密码</string>
+    <string name="settings_domain">域</string>
+    <string name="settings_cat_settings">连接参数</string>
+    <string name="settings_screen">显示</string>
+    <string name="settings_cat_screen">显示设置</string>
+    <string name="settings_cat_scale">缩放设置</string>
+    <string name="settings_colors">色彩深度</string>
+    <string-array name="colors_array">
+        <item>调色板（8 位）</item>
+        <item>高色彩（15 位）</item>
+        <item>高色彩（16 位）</item>
+        <item>真彩色（24 位）</item>
+        <item>最高质量（32 位）</item>
+    </string-array>
+    <!-- This array is used as is in code,
+	do not translate! -->
+    <string-array name="colors_values_array" translatable="false">
+        <item>8</item>
+        <item>15</item>
+        <item>16</item>
+        <item>24</item>
+        <item>32</item>
+    </string-array>
+    <string name="settings_resolution">分辨率</string>
+    <string name="resolution_automatic">自动</string>
+    <string name="resolution_fit">适应屏幕</string>
+    <string name="resolution_custom">自定义</string>
+    <string-array name="resolutions_array">
+        <item>自动</item>
+        <item>适应屏幕</item>
+        <item>自定义</item>
+        <item>640x480</item>
+        <item>720x480</item>
+        <item>800x600</item>
+        <item>1024x768</item>
+        <item>1280x1024</item>
+        <item>1440x900</item>
+        <item>1920x1080</item>
+        <item>1920x1200</item>
+    </string-array>
+    <!-- This array is used as is in code,
+	do not translate! -->
+    <string-array name="resolutions_values_array" translatable="false">
+        <item>automatic</item>
+        <item>fitscreen</item>
+        <item>custom</item>
+        <item>640x480</item>
+        <item>720x480</item>
+        <item>800x600</item>
+        <item>1024x768</item>
+        <item>1280x1024</item>
+        <item>1440x900</item>
+        <item>1920x1080</item>
+        <item>1920x1200</item>
+    </string-array>
+    <string name="settings_width">宽度</string>
+    <string name="settings_height">高度</string>
+    <string name="settings_scale">缩放比例</string>
+    <string name="settings_scale_desktop">桌面缩放</string>
+    <string name="settings_scale_device">设备缩放</string>
+    <string-array name="scale_mode_array">
+        <item>100%</item>
+        <item>140%</item>
+        <item>180%</item>
+        <item>Custom</item>
+    </string-array>
+    <string-array name="scale_mode_values_array" translatable="false">
+        <item>100</item>
+        <item>140</item>
+        <item>180</item>
+        <item>custom</item>
+    </string-array>
+    <string-array name="scale_device_array">
+        <item>100%</item>
+        <item>140%</item>
+        <item>180%</item>
+    </string-array>
+    <string-array name="scale_device_values_array" translatable="false">
+        <item>100</item>
+        <item>140</item>
+        <item>180</item>
+    </string-array>
+    <string name="settings_performance">性能</string>
+    <string name="settings_cat_performance">性能设置</string>
+    <string name="settings_perf_remotefx">RemoteFX</string>
+    <string name="settings_perf_gfx" translatable="false">GFX</string>
+    <string name="settings_perf_gfx_h264" translatable="false">H264</string>
+    <string name="settings_perf_wallpaper">桌面背景</string>
+    <string name="settings_perf_font_smoothing">字体平滑</string>
+    <string name="settings_perf_desktop_composition">桌面合成</string>
+    <string name="settings_perf_full_window_drag">拖动时显示窗口内容</string>
+    <string name="settings_perf_menu_animation">菜单动画</string>
+    <string name="settings_perf_theming">视觉样式</string>
+    <string name="settings_advanced">高级</string>
+    <string name="settings_tlsSecLevel">TLS 安全级别</string>
+    <string name="settings_tlsMinLevel">最低 TLS 版本</string>
+    <string name="settings_cat_gateway">网关</string>
+    <string name="settings_enable_gateway_settings">启用网关</string>
+    <string name="settings_gateway_settings">网关设置</string>
+    <string name="settings_redirect_sdcard">重定向 SD 卡</string>
+    <string name="settings_redirect_sound">重定向音频</string>
+    <string-array name="tlsSecLevel_array">
+        <item>使用默认</item>
+        <item>全部允许</item>
+        <item>80 位</item>
+        <item>112 位</item>
+        <item>128 位</item>
+        <item>192 位</item>
+        <item>256 位</item>
+    </string-array>
+    <string-array name="tlsSecLevel_values_array" translatable="false">
+        <item>-1</item>
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+    </string-array>
+    <string-array name="tlsMinLevel_array">
+        <item>使用默认</item>
+        <item>TLS 1.0</item>
+        <item>TLS 1.1</item>
+        <item>TLS 1.2</item>
+        <item>TLS 1.3</item>
+    </string-array>
+    <string-array name="tlsMinLevel_values_array" translatable="false">
+        <item>-1</item>
+        <item>0x0301</item>
+        <item>0x0302</item>
+        <item>0x0303</item>
+        <item>0x0304</item>
+    </string-array>
+    <string-array name="redirect_sound_array">
+        <item>不播放</item>
+        <item>在服务器播放</item>
+        <item>在设备播放</item>
+    </string-array>
+    <!-- This array is used as is in code,
+	do not translate! -->
+    <string-array name="redirect_sound_values_array" translatable="false">
+        <item>2</item>
+        <item>1</item>
+        <item>0</item>
+    </string-array>
+    <string name="settings_redirect_microphone">重定向麦克风</string>
+    <string name="settings_redirect_camera">重定向摄像头</string>
+    <string name="settings_redirect_printer">重定向打印机</string>
+    <string name="settings_redirect_clipboard">重定向剪贴板</string>
+    <string name="settings_security">安全</string>
+    <string-array name="security_array">
+        <item>自动</item>
+        <item>RDP</item>
+        <item>TLS</item>
+        <item>NLA</item>
+    </string-array>
+    <!-- This array is used as is in code,
+	do not translate! -->
+    <string-array name="security_values_array" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </string-array>
+    <string name="settings_remote_program">远程程序</string>
+    <string name="settings_alternate_shell">替代 Shell</string>
+    <string name="settings_work_dir">工作目录</string>
+    <string name="settings_async_channel">异步通道</string>
+    <string name="settings_async_update">异步更新</string>
+    <string name="settings_console_mode">控制台模式</string>
+    <string name="settings_cat_hyperv">Hyper-V</string>
+    <string name="settings_cat_redirection">声音与外设</string>
+    <string name="settings_cat_session">启动</string>
+    <string name="settings_vmconnect_mode">Hyper-V 控制台（vmconnect）</string>
+    <string name="settings_vmconnect_guid">虚拟机 ID（GUID）</string>
+    <!-- App settings strings -->
+    <string name="settings_password_present">*******</string>
+    <string name="settings_password_empty">未设置</string>
+    <string name="settings_cat_ui">界面</string>
+    <string name="settings_ui_hide_status_bar">隐藏状态栏</string>
+    <string name="settings_ui_hide_navigation_bar">隐藏导航栏</string>
+    <string name="settings_ui_swap_mouse_buttons">交换鼠标左右键</string>
+    <string name="settings_ui_invert_scrolling">反转滚动方向</string>
+    <string name="settings_ui_auto_scroll_touchpointer">触摸指针自动滚动</string>
+    <string name="settings_ui_ask_on_exit">退出时确认</string>
+    <string name="settings_ui_use_back_as_altf4">返回键发送 Alt+F4</string>
+    <string name="settings_ui_physical_keyboard_device_layout">使用 Android 键盘布局</string>
+    <string name="settings_ui_physical_keyboard_device_layout_summary_off">外接键盘：按键按远程电脑的布局输入。</string>
+    <string name="settings_ui_physical_keyboard_device_layout_summary_on">外接键盘：按键按 Android 的布局输入。</string>
+    <string name="settings_cat_power">功耗</string>
+    <string name="settings_cat_client">客户端</string>
+    <string name="settings_power_disconnect_timeout">空闲连接自动关闭</string>
+    <string name="settings_power_keep_screen_on_when_connected">连接时保持屏幕常亮</string>
+    <string name="settings_power_auto_reconnect">断线后自动重连</string>
+    <string name="settings_cat_security">安全</string>
+    <string name="settings_security_accept_certificates">接受所有证书</string>
+    <string name="settings_security_clear_certificate_cache">清除证书缓存</string>
+    <!-- Session strings -->
+    <string name="session_double_back_to_exit">再按一次返回键断开连接</string>
+    <!-- Activity titles -->
+    <string name="title_bookmark_settings">连接设置</string>
+    <string name="title_application_settings">设置</string>
+    <string name="title_create_shortcut">RDP 连接</string>
+    <string name="title_help">帮助</string>
+    <string name="title_about">关于</string>
+    <!-- Error message strings -->
+    <string name="error_bookmark_incomplete_title">不保存就退出？</string>
+    <string name="error_bookmark_incomplete">点「取消」放弃修改并退出，点「继续」补全必填的名称、地址与端口。</string>
+    <string name="error_connection_failure">无法连接到服务器！</string>
+    <!-- Info message strings -->
+    <string name="info_capabilities_changed">已改为服务器支持的显示设置。</string>
+    <string name="info_reconnecting">正在重连…</string>
+    <string name="info_reset_success">证书缓存已删除。</string>
+    <string name="info_reset_failed">删除证书缓存失败！</string>
+    <!-- Dialog strings -->
+    <string name="dlg_title_verify_certificate">验证证书</string>
+    <string name="dlg_msg_verify_certificate">无法验证远程电脑的身份。仍要继续连接吗？</string>
+    <string name="dlg_title_credentials">请输入登录凭据</string>
+    <string name="dlg_title_create_shortcut">创建快捷方式</string>
+    <string name="dlg_msg_create_shortcut">快捷方式名称：</string>
+    <string name="dlg_msg_connecting">正在连接…</string>
+    <string name="dlg_title_save_bookmark">保存连接？</string>
+    <string name="dlg_save_bookmark">是否保存对连接设置的修改？</string>
+    <string name="dlg_title_exit">退出应用？</string>
+    <string name="dlg_msg_exit">确定要退出应用吗？</string>
+    <string name="dlg_title_clear_cert_cache">删除证书？</string>
+    <string name="dlg_msg_clear_cert_cache">确定要删除所有已缓存的证书吗？</string>
+    <string name="debug_level">调试级别</string>
+    <string name="settings_debug">调试设置</string>
+    <string name="settings_cat_experimental">实验性功能</string>
+    <string name="settings_experimental_remoteapp">RemoteApp 窗口</string>
+    <string name="settings_experimental_remoteapp_summary">远程程序以独立窗口显示，而不是完整桌面。实验性功能，可能不稳定。</string>
+    <string name="experimental_feature_remoteapp">RemoteApp</string>
+    <string name="settings_experimental_camera">摄像头重定向</string>
+    <string name="settings_experimental_camera_summary">将本机摄像头共享给远程会话。实验性功能，可能不稳定。</string>
+    <string name="experimental_feature_camera">摄像头重定向</string>
+    <string name="dlg_title_experimental_feature">实验性功能</string>
+    <string name="dlg_msg_experimental_feature">%1$s 属于实验性功能，请先在实验性设置中开启后再使用。</string>
+    <string name="preference_key_experimental_remoteapp" translatable="false">experimental.remoteapp</string>
+    <string name="preference_key_experimental_camera" translatable="false">experimental.camera</string>
+    <string name="settings_experimental_udp">UDP 传输</string>
+    <string name="settings_experimental_udp_summary">与服务器协商 RDP-UDP 多传输通道，改善丢包网络下的响应。需要服务端和网络放行 UDP；协商失败会自动回落到 TCP。实验性功能。</string>
+    <string name="preference_key_experimental_udp" translatable="false">experimental.udp_transport</string>
+    <string name="preference_key_client_name" translatable="false">preference_key_client_name</string>
+    <string name="preference_title_client_name">客户端名称</string>
+    <string name="preference_default_client_name" translatable="false">CDBRDP</string>
+    <string name="preference_key_accept_certificates" translatable="false">security.accept_certificates</string>
+    <string name="preference_key_security_clear_certificate_cache" translatable="false">security.clear_certificate_cache</string>
+    <string name="preference_key_power_disconnect_timeout" translatable="false">power.disconnect_timeout</string>
+    <string name="preference_key_power_keep_screen_on_when_connected" translatable="false">power.keep_screen_on_when_connected</string>
+    <string name="preference_key_power_auto_reconnect" translatable="false">power.auto_reconnect</string>
+    <string name="preference_key_ui_hide_status_bar" translatable="false">ui.hide_status_bar</string>
+    <string name="preference_key_ui_hide_navigation_bar" translatable="false">ui.hide_navigation_bar</string>
+    <string name="preference_key_ui_ask_on_exit" translatable="false">ui.ask_on_exit</string>
+    <string name="preference_key_ui_auto_scroll_touchpointer" translatable="false">ui.auto_scroll_touchpointer</string>
+    <string name="preference_key_ui_invert_scrolling" translatable="false">ui.invert_scrolling</string>
+    <string name="preference_key_ui_swap_mouse_buttons" translatable="false">ui.swap_mouse_buttons</string>
+    <string name="preference_key_ui_mouse_sensitivity" translatable="false">ui.mouse_sensitivity</string>
+    <string name="preference_key_ui_touch_double_tap_ms" translatable="false">ui.touch_double_tap_ms</string>
+    <string name="preference_key_ui_touch_double_tap_slop_dp" translatable="false">ui.touch_double_tap_slop_dp</string>
+    <string name="preference_key_ui_long_press_ms" translatable="false">ui.long_press_ms</string>
+    <string name="preference_key_ui_drag_start_dp" translatable="false">ui.drag_start_dp</string>
+    <string name="preference_key_ui_share_storage" translatable="false">ui.share_storage</string>
+    <string name="preference_key_ui_use_back_as_altf4" translatable="false">ui.use_back_as_altf4</string>
+    <string name="preference_key_ui_physical_keyboard_device_layout" translatable="false">ui.physical_keyboard_device_layout</string>
+    <string name="preference_key_ui_fit_rounded_corners" translatable="false">ui.fit_rounded_corners</string>
+    <string name="settings_ui_fit_rounded_corners">适配圆角屏幕</string>
+    <string name="pref_key_theme" translatable="false">ui.theme</string>
+    <string name="pref_key_font_scale" translatable="false">ui.font_scale</string>
+    <string name="pref_title_theme">外观主题</string>
+    <string name="pref_title_font_scale">字号</string>
+    <string name="pref_summary_font_scale">调整应用界面文字大小</string>
+    <string-array name="pref_font_scale_entries">
+        <item>小（90%）</item>
+        <item>标准（100%）</item>
+        <item>大（115%）</item>
+        <item>特大（130%）</item>
+    </string-array>
+    <string-array name="pref_font_scale_values" translatable="false">
+        <item>0.9</item>
+        <item>1.0</item>
+        <item>1.15</item>
+        <item>1.3</item>
+    </string-array>
+    <string-array name="pref_theme_entries">
+        <item>跟随系统</item>
+        <item>浅色</item>
+        <item>深色</item>
+    </string-array>
+    <string-array name="pref_theme_values" translatable="false">
+        <item>auto</item>
+        <item>light</item>
+        <item>dark</item>
+    </string-array>
+    <string-array name="debug_array" translatable="false">
+        <item>OFF</item>
+        <item>FATAL</item>
+        <item>ERROR</item>
+        <item>WARN</item>
+        <item>INFO</item>
+        <item>DEBUG</item>
+        <item>TRACE</item>
+    </string-array>
+    <!-- This array is used as is in code,
+	do not translate! -->
+    <string-array name="debug_values_array" translatable="false">
+        <item>OFF</item>
+        <item>FATAL</item>
+        <item>ERROR</item>
+        <item>WARN</item>
+        <item>INFO</item>
+        <item>DEBUG</item>
+        <item>TRACE</item>
+    </string-array>
+
+    <string name="preference_key_h264" translatable="false">bookmark.perf_gfx_h264</string>
+    <string name="settings_loadBalanceInfo">负载均衡信息</string>
+
+    <!-- External display -->
+    <string name="select_display_title">选择显示器</string>
+    <string name="display_main_screen">主屏幕</string>
+
+    <!-- Print notifications -->
+    <string name="print_notif_channel">打印任务</string>
+    <string name="print_notif_title">收到打印任务</string>
+    <string name="print_notif_open">打开</string>
+    <string name="print_notif_print">打印</string>
+    <string name="accessibility_keyboard_label">CDBRDP 物理键盘</string>
+    <string name="accessibility_keyboard_description">将物理键盘快捷键（如 Win 键）发送到远程桌面。</string>
+    <string name="pref_title_keyboard_accessibility">物理键盘快捷键</string>
+    <string name="pref_summary_keyboard_accessibility">将 Win 键与系统快捷键发送到远程桌面，需要无障碍权限。</string>
+</resources>

@@ -1,0 +1,12 @@
+prefix=C:/dev/root/CDBRDP/client/Android/Studio/freeRDPCore/src/main/jniLibs/x86_64
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include
+
+Name: liburiparser
+Description: URI parsing and handling library
+
+Version: 1.0.2
+URL: https://uriparser.github.io/
+Libs: -L${libdir} -luriparser
+Cflags: -I${includedir}

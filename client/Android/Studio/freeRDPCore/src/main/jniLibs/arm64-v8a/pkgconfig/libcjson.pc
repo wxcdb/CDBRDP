@@ -1,0 +1,10 @@
+libdir=C:/dev/root/CDBRDP/client/Android/Studio/freeRDPCore/src/main/jniLibs/arm64-v8a/lib
+includedir=C:/dev/root/CDBRDP/client/Android/Studio/freeRDPCore/src/main/jniLibs/arm64-v8a/include
+
+Name: libcjson
+Version: 1.7.19
+Description: Ultralightweight JSON parser in ANSI C
+URL: https://github.com/DaveGamble/cJSON
+Libs: -L${libdir} -lcjson
+Libs.private: -lm
+Cflags: -I${includedir} -I${includedir}/cjson

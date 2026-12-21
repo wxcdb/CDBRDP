@@ -1,0 +1,422 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="cdb_tab_devices">我的设备</string>
+    <string name="cdb_tab_cloud">添加</string>
+    <string name="cdb_tab_settings">设置</string>
+
+    <string name="cdb_section_devices">我的设备</string>
+    <string name="cdb_home_tagline" translatable="false">CDBRDP · REMOTE DESK</string>
+    <string name="cdb_home_title">可控设备</string>
+    <string name="cdb_home_all_devices">全部设备</string>
+    <string name="cdb_home_summary">%1$d 台设备 · 全部可连接</string>
+    <string name="cdb_home_summary_empty">还没有添加设备</string>
+    <string name="cdb_home_section_ready">可连接设备</string>
+    <string name="cdb_home_card_subtitle">%1$s · %2$s</string>
+    <string name="cdb_badge_ready">可连接</string>
+
+    <string name="cdb_search_hint">搜索名称或地址</string>
+    <string name="cdb_add_device">添加设备</string>
+    <string name="cdb_online">在线</string>
+    <string name="cdb_enter_desktop">进入桌面</string>
+
+    <string name="cdb_home_subtitle">已保存的设备 · 点按直接连接</string>
+    <string name="cdb_count_pill">%1$d 台</string>
+    <string name="cdb_other_devices">其他设备</string>
+    <string name="cdb_other_count">共 %1$d 台</string>
+    <string name="cdb_open_desktop_hint">进入桌面 ›</string>
+    <string name="cdb_stat_protocol">协议</string>
+    <string name="cdb_stat_port">端口</string>
+    <string name="cdb_stat_resolution">分辨率</string>
+    <string name="cdb_resolution_auto">自动</string>
+    <string name="cdb_badge_rdp">RDP</string>
+    <string name="cdb_badge_quick_short">直连</string>
+    <string name="cdb_new_device_micro">NEW DEVICE / RDP</string>
+    <string name="cdb_new_device_heading">连接一台电脑</string>
+    <string name="cdb_new_device_desc">填写 Windows 电脑的地址与登录凭据，保存后即可发起远程桌面会话。</string>
+    <string name="cdb_new_device_note">连接前请确认电脑已开启「远程桌面」，且手机与电脑网络互通。</string>
+    <string name="cdb_adv_micro">SETTINGS / CDBRDP</string>
+    <string name="cdb_device_micro">RDP · DIRECT CONNECTION</string>
+    <string name="cdb_section_device_info_micro">DEVICE INFO</string>
+    <string name="cdb_section_shortcut_micro">SHORTCUT</string>
+    <string name="cdb_home_tip_title">连接前确认</string>
+    <string name="cdb_home_tip_desc">电脑已开启「远程桌面」，网络可达且防火墙放行 3389 端口。首次连接会要求核对服务器证书指纹。</string>
+
+    <string name="cdb_action_edit">编辑设备</string>
+    <string name="cdb_action_screen">屏幕</string>
+    <string name="cdb_action_performance">性能</string>
+    <string name="cdb_action_more">更多</string>
+    <string name="cdb_shortcut_section">快捷方式</string>
+    <string name="cdb_add_to_desktop">添加到桌面</string>
+    <string name="cdb_add_to_desktop_desc">在桌面一键直达这台设备</string>
+    <string name="cdb_menu_credentials">登录凭据</string>
+    <string name="cdb_menu_advanced">高级设置</string>
+    <string name="cdb_menu_shortcut">添加到桌面</string>
+    <string name="cdb_menu_copy_address">复制地址</string>
+    <string name="cdb_shortcut_added">已发送到桌面</string>
+    <string name="cdb_shortcut_unsupported">当前桌面不支持添加，可长按应用图标创建</string>
+    <string name="cdb_copied">已复制</string>
+
+    <string name="cdb_device_info">设备信息</string>
+    <string name="cdb_address">地址</string>
+    <string name="cdb_username">用户名</string>
+    <string name="cdb_resolution">分辨率</string>
+    <string name="cdb_color_depth">色彩深度</string>
+    <string name="cdb_edit">编辑</string>
+    <string name="cdb_delete">删除</string>
+    <string name="cdb_delete_device">删除设备</string>
+    <string name="cdb_delete_device_desc">从本机移除这台已保存的设备</string>
+    <string name="cdb_export">导出 RDP 文件</string>
+
+    <string name="cdb_settings">设置</string>
+    <string name="cdb_mine_title">我的</string>
+    <string name="cdb_pref_ask_exit">退出时确认</string>
+    <string name="cdb_pref_keep_screen">连接时保持屏幕常亮</string>
+    <string name="cdb_pref_auto_reconnect">断线自动重连</string>
+    <string name="cdb_pref_advanced">高级设置</string>
+    <string name="cdb_pref_help">帮助与反馈</string>
+    <string name="cdb_pref_about">关于</string>
+    <string name="cdb_version_fmt">CDBRDP %1$s · FreeRDP 3.35.0</string>
+    <string name="cdb_quit">退出应用</string>
+
+    <string name="cdb_session_actions">操作</string>
+    <string name="cdb_session_keyboard">键盘</string>
+    <string name="cdb_session_pointer">指针</string>
+    <string name="cdb_session_fit">适配</string>
+    <string name="cdb_session_disconnect">断开</string>
+
+    <string name="cdb_sheet_status_ok">会话已连接</string>
+    <string name="cdb_sheet_secure">TLS 加密</string>
+    <string name="cdb_sheet_exit">断开连接</string>
+    <string name="cdb_sheet_keyboard">键盘</string>
+    <string name="cdb_sheet_fit">适配屏幕</string>
+    <string name="cdb_sheet_pointer">触控板</string>
+    <string name="cdb_touch_mode">触摸</string>
+    <string name="cdb_sheet_display">显示</string>
+    <string name="cdb_sheet_fit_switch">适应屏幕</string>
+    <string name="cdb_sheet_keep">屏幕常亮</string>
+    <string name="cdb_coming_soon">该功能当前版本暂不支持</string>
+    <string name="cdb_cloud_tip">云设备需要账号服务，本地版暂不支持</string>
+    <string name="cdb_no_recent">暂无最近连接</string>
+    <string name="cdb_devices_count">%1$d 台设备</string>
+    <string name="cdb_delete_confirm">确定删除这台设备吗？</string>
+    <string name="cdb_cancel">取消</string>
+    <string name="cdb_confirm">确定</string>
+    <string name="cdb_connected_to">正在连接 %1$s</string>
+    <string name="cdb_exit_session_msg">确定要断开当前远程桌面吗？</string>
+    <string name="cdb_save_and_connect">保存并连接</string>
+    <string name="cdb_host_required">请填写设备地址</string>
+    <string name="cdb_saved">已保存</string>
+    <string name="cdb_port_invalid">端口需为 1–65535 之间的数字</string>
+    <string name="cdb_save_failed">保存失败，请重试</string>
+    <string name="cdb_delete_failed">删除失败，请重试</string>
+
+    <!-- 高级设置 -->
+    <string name="cdb_adv_title">设置</string>
+    <string name="cdb_adv_group_general">常规</string>
+    <string name="cdb_adv_client_name">客户端名称</string>
+    <string name="cdb_adv_client_name_desc">远程电脑上显示的本机名称</string>
+    <string name="cdb_adv_client_name_title">修改客户端名称</string>
+
+    <string name="cdb_adv_group_input">操作与输入</string>
+    <string name="cdb_adv_invert_scroll">反转滚轮方向</string>
+    <string name="cdb_adv_invert_scroll_desc">双指滑动时页面滚动方向相反</string>
+    <string name="cdb_adv_swap_mouse">交换鼠标左右键</string>
+    <string name="cdb_adv_mouse_sensitivity">鼠标灵敏度</string>
+    <string name="cdb_adv_mouse_sensitivity_desc">触控板模式下光标的移动速度</string>
+    <string name="cdb_adv_mouse_sensitivity_value">%1$d%%</string>
+    <string name="cdb_adv_mouse_sensitivity_tip">默认 120%；数值越大，同样的滑动距离光标移动越远</string>
+    <string name="cdb_adv_mouse_sensitivity_reset">恢复默认</string>
+    <string name="cdb_adv_double_tap_time">双击时间容错</string>
+    <string name="cdb_adv_double_tap_time_desc">触摸模式下两次轻点的最大间隔</string>
+    <string name="cdb_adv_double_tap_time_value">%1$d ms</string>
+    <string name="cdb_adv_double_tap_time_tip">默认 350 ms；调小双击更灵敏，调大适合较慢的连点</string>
+    <string name="cdb_adv_double_tap_slop">双击位置容错</string>
+    <string name="cdb_adv_double_tap_slop_desc">两次落点相距在此范围内时，第二次点击自动吸附到第一次位置</string>
+    <string name="cdb_adv_double_tap_slop_value">%1$d dp</string>
+    <string name="cdb_adv_double_tap_slop_off">关闭</string>
+    <string name="cdb_adv_double_tap_slop_tip">默认 36 dp；设为 0 可关闭位置吸附</string>
+    <string name="cdb_adv_long_press">长按触发时间</string>
+    <string name="cdb_adv_long_press_desc">长按多久进入右键 / 拖动模拟模式（触摸与触控板模式通用）</string>
+    <string name="cdb_adv_long_press_value">%1$d ms</string>
+    <string name="cdb_adv_long_press_tip">默认 300 ms；调短更容易触发拖动，调长可减少误触</string>
+    <string name="cdb_adv_drag_start">拖动启动距离</string>
+    <string name="cdb_adv_drag_start_desc">长按后手指移动超过该距离才开始拖动</string>
+    <string name="cdb_adv_drag_start_value">%1$d dp</string>
+    <string name="cdb_adv_drag_start_tip">默认 16 dp；调小拖动更跟手，调大减少长按右键时的误拖动</string>
+    <string name="cdb_adv_touch_autoscroll">触摸指针自动滚动</string>
+    <string name="cdb_adv_touch_autoscroll_desc">指针移到屏幕边缘时自动滚动画面</string>
+    <string name="cdb_adv_back_altf4">返回键发送 Alt+F4</string>
+    <string name="cdb_adv_back_altf4_desc">便于快速关闭远程窗口</string>
+    <string name="cdb_adv_phys_keyboard">外接键盘使用手机布局</string>
+    <string name="cdb_adv_phys_keyboard_desc">按键按 Android 布局映射，而非远端的键盘布局</string>
+    <string name="cdb_adv_keyboard_a11y">键盘辅助功能</string>
+    <string name="cdb_adv_keyboard_a11y_desc">部分输入法无法输入时，在此开启无障碍服务</string>
+
+    <string name="cdb_adv_group_storage">文件与存储</string>
+    <string name="cdb_adv_share_storage">共享本机存储</string>
+    <string name="cdb_adv_share_storage_desc">连接后远程电脑中出现名为 sdcard 的磁盘，可读写手机的下载、文档、相册等目录</string>
+    <string name="cdb_adv_share_storage_grant">共享手机存储需要「所有文件访问」权限，请在接下来的系统页面中允许</string>
+    <string name="cdb_adv_share_storage_denied">未获得「所有文件访问」权限，共享已关闭</string>
+
+    <string name="cdb_adv_group_display">显示</string>
+    <string name="cdb_adv_rounded">适配圆角屏幕</string>
+    <string name="cdb_adv_rounded_desc">在圆角屏幕上裁切画面边缘，避免遮挡</string>
+    <string name="cdb_adv_hide_status">隐藏状态栏</string>
+    <string name="cdb_adv_hide_status_desc">远控时全屏显示，隐藏顶部状态栏</string>
+    <string name="cdb_adv_hide_nav">隐藏导航栏</string>
+    <string name="cdb_adv_hide_nav_desc">隐藏底部手势条 / 导航键</string>
+
+    <string name="cdb_adv_group_power">连接与功耗</string>
+    <string name="cdb_adv_idle">空闲自动断开</string>
+    <string name="cdb_adv_idle_desc">无操作指定时长后自动断开连接</string>
+    <string name="cdb_adv_idle_never">不断开</string>
+    <string name="cdb_adv_idle_value">%1$d 分钟</string>
+    <string name="cdb_adv_idle_title">空闲断开时间（分钟，0 为不断开）</string>
+    <string name="cdb_adv_keep_screen">连接时保持屏幕常亮</string>
+    <string name="cdb_adv_auto_reconnect">断线后自动重连</string>
+
+    <string name="cdb_adv_group_security">安全</string>
+    <string name="cdb_adv_accept_cert">接受所有证书</string>
+    <string name="cdb_adv_accept_cert_desc">跳过证书校验，仅在完全信任网络时开启</string>
+    <string name="cdb_adv_clear_cert">清除证书缓存</string>
+    <string name="cdb_adv_clear_cert_desc">删除已保存的服务器证书，下次连接需重新确认</string>
+    <string name="cdb_adv_clear_cert_title">清除证书缓存？</string>
+    <string name="cdb_adv_clear_cert_msg">将删除所有已保存的服务器证书，下次连接时需要重新确认指纹。</string>
+    <string name="cdb_adv_clear_done">证书缓存已清除</string>
+    <string name="cdb_adv_clear_failed">清除失败，请稍后重试</string>
+
+    <string name="cdb_adv_group_experimental">实验性功能</string>
+    <string name="cdb_adv_group_misc">其他</string>
+    <string name="cdb_adv_remoteapp">RemoteApp 独立窗口</string>
+    <string name="cdb_adv_remoteapp_desc">远程程序以独立窗口显示，而不是完整桌面</string>
+    <string name="cdb_adv_camera">摄像头重定向</string>
+    <string name="cdb_adv_camera_desc">把手机摄像头共享给远程会话</string>
+    <string name="cdb_adv_saved">已保存</string>
+
+    <!-- 帮助 -->
+    <string name="cdb_help_title">帮助与反馈</string>
+    <string name="cdb_help_group_start">快速开始</string>
+    <string name="cdb_help_step1">在首页点右下角「+」，填写电脑的 IP 地址与端口</string>
+    <string name="cdb_help_step2">填写用户名与密码，保存后点设备卡片进入详情</string>
+    <string name="cdb_help_step3">点「进入桌面」发起连接，远控时用右侧工具栏调出操作面板</string>
+    <string name="cdb_help_group_gesture">手势操作</string>
+    <string name="cdb_help_g1">单指轻点 / 长按拖动</string>
+    <string name="cdb_help_g1_desc">对应左键单击、按住左键拖动</string>
+    <string name="cdb_help_g2">双指上下滑动</string>
+    <string name="cdb_help_g2_desc">对应滚轮滚动</string>
+    <string name="cdb_help_g3">双指捏合</string>
+    <string name="cdb_help_g3_desc">缩放画面比例</string>
+    <string name="cdb_help_g4">开启「指针」</string>
+    <string name="cdb_help_g4_desc">出现虚拟鼠标，可精确移动光标并使用左右键</string>
+    <string name="cdb_help_group_faq">常见问题</string>
+    <string name="cdb_help_q1">连不上电脑怎么办？</string>
+    <string name="cdb_help_a1">确认电脑已开启「远程桌面」，3389 端口可访问，且手机与电脑网络互通。公司或校园网常在防火墙上屏蔽该端口，可尝试手机热点。</string>
+    <string name="cdb_help_q2">为什么提示证书不受信任？</string>
+    <string name="cdb_help_a2">首次连接会显示服务器证书指纹，核对无误后接受即可。除非完全信任当前网络，不建议在高级设置中开启「接受所有证书」。</string>
+    <string name="cdb_help_q3">画面卡顿、延迟高？</string>
+    <string name="cdb_help_a3">调低远程电脑的分辨率与色彩深度，关闭壁纸与窗口动画；也可在设备详情的高级设置里改小分辨率。</string>
+    <string name="cdb_help_q4">键盘打不出字？</string>
+    <string name="cdb_help_a4">在高级设置中打开「键盘辅助功能」，为当前输入法开启无障碍服务后重新连接。</string>
+    <string name="cdb_help_q5">如何断开连接？</string>
+    <string name="cdb_help_a5">点右侧工具栏的「断开」，或在操作面板里选择「退出远控」。</string>
+    <string name="cdb_help_group_shortcut">常用快捷键</string>
+    <string name="cdb_help_s1">关闭远程窗口</string>
+    <string name="cdb_help_s2">打开安全选项（Ctrl+Alt+Del）</string>
+    <string name="cdb_help_s3">打开开始菜单</string>
+    <string name="cdb_help_footer">仍有问题？可在项目页面提交 issue，附上系统版本与错误提示。</string>
+
+    <!-- 关于 -->
+    <string name="cdb_about_title">关于</string>
+    <string name="cdb_about_app_name">CDBRDP</string>
+    <string name="cdb_about_tagline">基于 FreeRDP 的 Android 远程桌面客户端</string>
+    <string name="cdb_about_group_version">版本信息</string>
+    <string name="cdb_about_app_version">应用版本</string>
+    <string name="cdb_about_core_version">FreeRDP 核心</string>
+    <string name="cdb_about_android">Android 版本</string>
+    <string name="cdb_about_device">设备型号</string>
+    <string name="cdb_about_group_components">开源组件</string>
+    <string name="cdb_about_license">许可协议</string>
+    <string name="cdb_about_license_value">Mozilla Public License 2.0</string>
+    <string name="cdb_about_group_links">相关链接</string>
+    <string name="cdb_about_project">项目主页</string>
+    <string name="cdb_about_issues">问题反馈</string>
+    <string name="cdb_about_footer">个人定制构建</string>
+    <string name="cdb_shortcut_title">创建桌面快捷方式</string>
+    <string name="cdb_sheet_rotate">旋转</string>
+    <string name="cdb_sheet_collapse">收起面板</string>
+    <string name="cdb_sheet_reset_zoom">重置缩放</string>
+    <string name="cdb_sheet_fit_screen">适应屏幕</string>
+    <string name="cdb_empty_hint">点击底部「添加设备」添加你的第一台电脑</string>
+    <string name="cdb_hud_connecting">连接中…</string>
+    <string name="cdb_hud_net_good">网络良好</string>
+    <string name="cdb_hud_net_ok">网络一般</string>
+    <string name="cdb_hud_net_bad">网络较差</string>
+    <string name="cdb_hud_net_unknown">检测中</string>
+    <string name="cdb_hud_network">%1$s · %2$d ms</string>
+    <string name="cdb_hud_latency">%1$d ms</string>
+    <string name="cdb_hud_unknown">—</string>
+    <string name="cdb_hud_quality_unknown">—</string>
+    <string name="cdb_hud_quality">%1$d×%2$d</string>
+    <string name="cdb_hud_traffic_unknown">—</string>
+    <string name="cdb_hud_traffic">↓ %1$s</string>
+    <string name="cdb_hud_tcp">TCP</string>
+    <string name="cdb_hud_udp">UDP</string>
+    <string name="cdb_hud_udp_pending">UDP…</string>
+
+    <!-- 设置分组与全局/设备分区 -->
+    <string name="settings_cat_general">通用</string>
+    <string name="settings_cat_appearance">外观与主题</string>
+    <string name="settings_cat_appearance_summary">深色模式、网络浮层、系统栏</string>
+    <string name="settings_cat_input">输入与手势</string>
+    <string name="settings_cat_input_summary">触控板、鼠标按键、键盘</string>
+    <string name="settings_cat_defaults">新建会话</string>
+    <string name="settings_cat_defaults_title">新建设备默认值</string>
+    <string name="settings_cat_defaults_summary">只影响之后新建的设备</string>
+    <string name="settings_cat_connection">连接</string>
+    <string name="settings_cat_network">网络与传输</string>
+    <string name="settings_cat_network_summary">UDP 多传输、自动重连</string>
+    <string name="settings_cat_more">安全与高级</string>
+    <string name="settings_cat_theme">主题</string>
+    <string name="settings_cat_session_ui">会话界面</string>
+    <string name="settings_cat_pointer">指针与手势</string>
+    <string name="settings_cat_keyboard">键盘</string>
+    <string name="settings_cat_ui_misc">其他</string>
+    <string name="settings_cat_transport">传输</string>
+    <string name="settings_cat_transport_note">说明</string>
+    <string name="settings_cat_defaults_display">显示</string>
+    <string name="settings_cat_defaults_note">说明</string>
+    <string name="pref_summary_theme">跟随系统会在系统切换深色时自动切换</string>
+
+    <string name="settings_ui_show_hud">网络信息浮层</string>
+    <string name="settings_ui_show_hud_summary">会话左上角显示延迟、协议、分辨率与码率</string>
+    <string name="settings_ui_default_pointer">默认输入方式</string>
+    <string name="settings_ui_default_pointer_summary">进入会话时使用触摸还是触控板</string>
+    <string name="settings_network_note_title">UDP 传输说明</string>
+    <string name="settings_network_note">RDP 的画面仍由图形通道传输，UDP 只承载其中可走多传输的图形数据，用来在丢包网络下降低延迟。需要服务端支持 RDP-UDP（Windows 8/Server 2012 及以上，且放行 UDP 3390），协商失败会自动回落到 TCP，不会影响连接。</string>
+    <string name="settings_defaults_note_title">关于默认值</string>
+    <string name="settings_defaults_note">这里只决定新设备第一次创建时的分辨率、色深和 H.264 开关。已经存在的设备请在设备详情里单独修改，互不影响。</string>
+    <string name="settings_default_resolution">默认分辨率</string>
+    <string name="settings_default_colors">默认色深</string>
+    <string name="settings_default_h264">默认启用 H.264</string>
+    <string name="settings_default_h264_summary">显卡支持时优先用 H.264 编码，画面更流畅、带宽更低</string>
+
+    <string-array name="pointer_mode_entries">
+        <item>触摸（直接点按）</item>
+        <item>触控板（光标 + 手势）</item>
+    </string-array>
+    <string-array name="pointer_mode_values" translatable="false">
+        <item>touch</item>
+        <item>pointer</item>
+    </string-array>
+    <string-array name="default_resolution_entries">
+        <item>跟随设备</item>
+        <item>适应屏幕</item>
+        <item>1280×1024</item>
+        <item>1920×1080</item>
+        <item>1920×1200</item>
+    </string-array>
+    <string-array name="default_resolution_values" translatable="false">
+        <item>automatic</item>
+        <item>fitscreen</item>
+        <item>1280x1024</item>
+        <item>1920x1080</item>
+        <item>1920x1200</item>
+    </string-array>
+    <string-array name="default_colors_entries">
+        <item>32 位（推荐）</item>
+        <item>24 位</item>
+        <item>16 位（省流）</item>
+    </string-array>
+    <string-array name="default_colors_values" translatable="false">
+        <item>32</item>
+        <item>24</item>
+        <item>16</item>
+    </string-array>
+
+    <string name="preference_key_ui_show_hud" translatable="false">ui.show_hud</string>
+    <string name="preference_key_ui_default_pointer_mode" translatable="false">ui.default_pointer_mode</string>
+    <string name="preference_key_default_resolution" translatable="false">defaults.resolution</string>
+    <string name="preference_key_default_colors" translatable="false">defaults.colors</string>
+    <string name="preference_key_default_h264" translatable="false">defaults.h264</string>
+
+    <!-- 会话面板 -->
+    <string name="cdb_panel_input">输入</string>
+    <string name="cdb_panel_display">显示</string>
+    <string name="cdb_panel_quality">画质</string>
+    <string name="cdb_panel_network">网络</string>
+    <string name="cdb_panel_other">其他</string>
+    <string name="cdb_panel_resolution">分辨率</string>
+    <string name="cdb_panel_desktop_scale">桌面缩放</string>
+    <string name="cdb_panel_scale_100">100%</string>
+    <string name="cdb_panel_scale_title">桌面缩放比例</string>
+    <string name="cdb_panel_sound">声音</string>
+    <string name="cdb_panel_sound_on">已开启</string>
+    <string name="cdb_panel_sound_off">已关闭</string>
+    <string name="cdb_panel_h264">H.264 编码</string>
+    <string name="cdb_panel_udp">UDP 多传输</string>
+    <string name="cdb_panel_hud">网络信息</string>
+    <string name="cdb_panel_gesture_hint_touch">轻点左键 · 连点两次=双击 · 长按右键 · 长按后拖动=左键拖拽 · 拖动光标跟手 · 快滑滚动（带惯性）· 双指轻点右键 · 双指滑动滚动（无惯性）· 三指键盘</string>
+    <string name="cdb_panel_gesture_hint_pointer">单指滑动移动光标 · 轻点左键 · 连点两次=双击 · 长按右键 · 长按后拖动=左键拖拽 · 双指轻点右键 · 双指滑动滚动（无惯性）· 三指键盘</string>
+    <string name="cdb_panel_gesture_hint">轻点左键 · 连点两次=双击 · 长按右键 · 长按后拖动=左键拖拽 · 拖动光标跟手 · 快滑滚动（带惯性）· 双指轻点右键 · 双指滑动滚动（无惯性）· 三指键盘</string>
+    <string name="cdb_need_reconnect">已保存，重新连接后生效</string>
+    <string name="cdb_reconnecting">正在重新连接…</string>
+    <string name="cdb_resolution_title">选择分辨率</string>
+    <string name="cdb_resolution_follow">跟随屏幕 · %1$d×%2$d</string>
+    <string name="cdb_resolution_applied">已请求切换到 %1$d×%2$d</string>
+    <string name="cdb_panel_current">当前</string>
+
+    <!-- 单台设备设置 -->
+    <string name="settings_cat_device">设备</string>
+    <string name="settings_cat_login">登录</string>
+    <string name="settings_cat_display_quality">显示与画质</string>
+    <string name="settings_cat_device_advanced">高级与外设</string>
+    <string name="settings_device_scope">仅对这台设备生效</string>
+    <string name="settings_device_scope_summary">「%1$s」的分辨率、画质、声音等都在这里调整，不会影响其他设备；全局选项在首页右上角的设置里。</string>
+    <string name="settings_screen_summary">分辨率、色深、缩放</string>
+    <string name="settings_performance_summary">H.264、RemoteFX、桌面特效</string>
+    <string name="settings_advanced_summary">声音、网关、安全、启动程序</string>
+
+    <string name="cdb_hud_label_net">网络</string>
+    <string name="cdb_hud_label_link">链路</string>
+    <string name="cdb_hud_label_screen">画面</string>
+    <string name="cdb_hud_label_rate">码率</string>
+    <string name="cdb_hud_label_fps">帧率</string>
+    <string name="cdb_hud_fps_unknown">—</string>
+    <string name="cdb_hud_fps">%1$d fps</string>
+
+    <string name="cdb_adv_group_appearance">外观与主题</string>
+    <string name="cdb_adv_theme">主题</string>
+    <string name="cdb_adv_theme_desc">跟随系统会在系统切换深色时自动切换</string>
+    <string name="cdb_adv_theme_auto">跟随系统</string>
+    <string name="cdb_adv_theme_light">浅色</string>
+    <string name="cdb_adv_theme_dark">深色</string>
+    <string name="cdb_adv_font_scale">字号</string>
+    <string name="cdb_adv_font_scale_desc">调整应用界面文字大小，返回首页后自动生效</string>
+    <string name="cdb_adv_font_scale_small">小（90%）</string>
+    <string name="cdb_adv_font_scale_standard">标准（100%）</string>
+    <string name="cdb_adv_font_scale_large">大（115%）</string>
+    <string name="cdb_adv_font_scale_xlarge">特大（130%）</string>
+    <string name="cdb_adv_hud">网络信息浮层</string>
+    <string name="cdb_adv_hud_desc">会话左上角显示延迟、协议、分辨率与码率</string>
+    <string name="cdb_adv_pointer_mode">默认输入方式</string>
+    <string name="cdb_adv_pointer_mode_desc">进入会话时用触摸还是触控板</string>
+    <string name="cdb_adv_ptr_touch">触摸（直接点按）</string>
+    <string name="cdb_adv_ptr_pointer">触控板（光标 + 手势）</string>
+    <string name="cdb_adv_group_defaults">新建设备默认值</string>
+    <string name="cdb_adv_default_resolution">默认分辨率</string>
+    <string name="cdb_adv_default_colors">默认色深</string>
+    <string name="cdb_adv_default_h264">默认启用 H.264</string>
+    <string name="cdb_adv_default_h264_desc">显卡支持时优先用 H.264 编码，画面更流畅、带宽更低</string>
+    <string name="cdb_adv_group_network">网络与传输</string>
+    <string name="cdb_adv_udp">UDP 多传输</string>
+    <string name="cdb_adv_udp_desc">在支持的服务器上用 UDP 承载图形数据，降低丢包时的延迟；协商失败自动回落 TCP。需要重新连接生效</string>
+    <string name="cdb_adv_res_auto">跟随设备</string>
+    <string name="cdb_adv_res_fit">适应屏幕</string>
+    <string name="cdb_adv_color_32">32 位（推荐）</string>
+    <string name="cdb_adv_color_24">24 位</string>
+    <string name="cdb_adv_color_16">16 位（省流）</string>
+    <string name="cdb_adv_defaults_note">只影响之后新建的设备，已存在的设备在设备详情里单独设置</string>
+    <string name="cdb_zoom_reset_done">已恢复 100% 原始大小</string>
+    <string name="cdb_zoom_fit_done">已缩放到 %1$d%%，整个桌面可见</string>
+    <string name="cdb_zoom_fit_already">当前画面已完整显示，无需缩放</string>
+</resources>

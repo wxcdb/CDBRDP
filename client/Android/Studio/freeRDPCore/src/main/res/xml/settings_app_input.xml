@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory android:title="@string/settings_cat_pointer">
+
+        <ListPreference
+            android:defaultValue="touch"
+            android:entries="@array/pointer_mode_entries"
+            android:entryValues="@array/pointer_mode_values"
+            android:key="@string/preference_key_ui_default_pointer_mode"
+            android:summary="@string/settings_ui_default_pointer_summary"
+            android:title="@string/settings_ui_default_pointer"
+            app:useSimpleSummaryProvider="true" />
+
+        <SwitchPreferenceCompat
+            android:key="@string/preference_key_ui_swap_mouse_buttons"
+            android:title="@string/settings_ui_swap_mouse_buttons" />
+
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="@string/preference_key_ui_invert_scrolling"
+            android:title="@string/settings_ui_invert_scrolling" />
+
+        <SwitchPreferenceCompat
+            android:key="@string/preference_key_ui_auto_scroll_touchpointer"
+            android:title="@string/settings_ui_auto_scroll_touchpointer" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/settings_cat_keyboard">
+
+        <SwitchPreferenceCompat
+            android:key="@string/preference_key_ui_use_back_as_altf4"
+            android:title="@string/settings_ui_use_back_as_altf4" />
+
+        <SwitchPreferenceCompat
+            android:defaultValue="false"
+            android:key="@string/preference_key_ui_physical_keyboard_device_layout"
+            android:summaryOff="@string/settings_ui_physical_keyboard_device_layout_summary_off"
+            android:summaryOn="@string/settings_ui_physical_keyboard_device_layout_summary_on"
+            android:title="@string/settings_ui_physical_keyboard_device_layout" />
+
+        <Preference
+            android:title="@string/pref_title_keyboard_accessibility"
+            android:summary="@string/pref_summary_keyboard_accessibility">
+            <intent android:action="android.settings.ACCESSIBILITY_SETTINGS" />
+        </Preference>
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/settings_cat_ui_misc">
+
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="@string/preference_key_ui_ask_on_exit"
+            android:title="@string/settings_ui_ask_on_exit" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

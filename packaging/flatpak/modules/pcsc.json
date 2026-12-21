@@ -1,0 +1,29 @@
+{
+	"name": "pcsc",
+	"buildsystem": "meson",
+	"builddir": true,
+	"config-opts": [
+		"-Dlibsystemd=false",
+		"-Db_staticpic=true",
+		"-Dlibusb=false",
+		"-Dpolkit=false"
+	],
+	"sources": [
+		{
+			"type": "archive",
+			"url": "https://github.com/LudovicRousseau/PCSC/archive/refs/tags/2.5.4.tar.gz",
+			"sha256": "86f5563806bd8d3992dd2d832e95f58c3eb7d6f78a9da7f12bbac304b1ec71d3",
+			"x-checker-data": {
+				"type": "anitya",
+				"project-id": 2611,
+				"stable-only": true,
+				"url-template":
+				    "https://github.com/LudovicRousseau/PCSC/archive/refs/tags/${version}.tar.gz"
+			}
+		}
+	],
+	"cleanup": [
+		"/share/doc",
+		"/share/man"
+	]
+}

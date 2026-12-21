@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <style name="Theme.Main" parent="@style/Theme.AppCompat.DayNight.DarkActionBar">
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">@color/cdb_bg</item>
+        <item name="android:navigationBarColor">@color/cdb_bg</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+
+    <style name="Theme.Main.NoActionBar" parent="@style/Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/cdb_primary</item>
+        <item name="colorPrimaryDark">@color/cdb_primary_dark</item>
+        <item name="colorAccent">@color/cdb_primary</item>
+        <item name="colorControlNormal">@color/cdb_text_3</item>
+        <item name="colorControlActivated">@color/cdb_primary</item>
+        <item name="colorControlHighlight">@color/cdb_primary_soft</item>
+        <item name="android:windowBackground">@color/cdb_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">@color/cdb_bg</item>
+        <item name="android:navigationBarColor">@color/cdb_bg</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:textColorPrimary">@color/cdb_text</item>
+        <item name="android:textColorSecondary">@color/cdb_text_2</item>
+        <item name="android:textColorHint">@color/cdb_text_3</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="preferenceTheme">@style/PreferenceTheme.CDB</item>
+    </style>
+
+    <style name="Theme.Main.Session" parent="@style/Theme.Main.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <style name="CdbPanelSection">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">18dp</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:textColor">@color/cdb_primary</item>
+    </style>
+
+    <!-- 面板里的紧凑选择卡片：无窗口底色、无最小宽度约束，宽度由代码按 300dp 上限设置 -->
+    <style name="Theme.CDB.Dialog" parent="@style/Theme.AppCompat.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowMinWidthMajor">0%</item>
+        <item name="android:windowMinWidthMinor">0%</item>
+        <item name="android:backgroundDimAmount">0.4</item>
+    </style>
+</resources>

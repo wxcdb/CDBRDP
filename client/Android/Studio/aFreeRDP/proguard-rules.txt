@@ -1,0 +1,21 @@
+# FreeRDP native (JNI) looks up this class and its static callbacks by name
+-keep class com.freerdp.freerdpcore.services.LibFreeRDP { *; }
+-keepclasseswithmembernames,includedescriptorclasses class * { native <methods>; }
+
+# Room generated implementations are looked up reflectively
+-keep class * extends androidx.room.RoomDatabase
+-keep @androidx.room.Entity class *
+-dontwarn androidx.room.paging.**
+
+# 设置类页面：XML 里用字符串类名引用 Fragment / 自定义 Preference，
+# R8 改名后反射实例化会 ClassNotFoundException，必须保持原类名与无参构造
+-keep class com.freerdp.freerdpcore.presentation.BookmarkActivity$* { *; }
+-keep class com.freerdp.freerdpcore.presentation.ApplicationSettingsActivity$* { *; }
+-keep class com.freerdp.freerdpcore.utils.IntEditTextPreference { *; }
+-keep class com.freerdp.freerdpcore.utils.IntListPreference { *; }
+
+# Suppress warnings for optional dependencies not present on Android
+-dontwarn java.awt.**
+-dontwarn javax.naming.**
+-dontwarn org.slf4j.**
+-dontwarn com.sun.jna.**
